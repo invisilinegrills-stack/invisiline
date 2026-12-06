@@ -1,0 +1,17 @@
+# Runtime lead records, uploaded site photos, and PHP sessions
+storage/leads/
+storage/sessions/
+storage/uploads/
+
+# Unused / oversized raw video assets (active homepage video is assets/videos/video1.mp4)
+assets/videos/Video Project 76.mp4
+assets/videos/hero-awareness.mp4
+
+# Environment, logs, temp & OS files
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
